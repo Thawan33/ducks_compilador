@@ -1,0 +1,3 @@
+// Erro sintático: falta ; no fim da declaração
+int x = 5
+registrar("ok");

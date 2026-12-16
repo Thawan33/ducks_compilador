@@ -1,0 +1,2 @@
+// Erro léxico: string sem aspas de fechamento
+registrar("início da rotina);

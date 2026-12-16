@@ -1,0 +1,10 @@
+// if / else com comparação entre float e int
+float uso_disco = 82.0;
+float limite = 80;          // int promovido para float: permitido
+
+if (uso_disco > limite) {
+    registrar("Disco acima do limite");
+    executar("limpar_temporarios");
+} else {
+    registrar("Disco OK");
+}

@@ -1,0 +1,2 @@
+// Erro semântico: float não pode ser guardado em int
+int tentativas = 2.5;

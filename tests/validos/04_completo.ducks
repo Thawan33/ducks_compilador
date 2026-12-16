@@ -1,0 +1,18 @@
+// Rotina de deploy com novas tentativas
+int max_tentativas = 3;
+int falhas = 0;
+float tempo_espera = 1.5;
+string ambiente = "producao";
+
+registrar("Deploy em " + ambiente);
+for (int t = 1; t <= max_tentativas; t = t + 1) {
+    executar("deploy_" + ambiente);
+    falhas = falhas + 1;
+    tempo_espera = tempo_espera * 2;
+}
+
+if (falhas >= max_tentativas) {
+    registrar("Deploy falhou em todas as tentativas");
+} else {
+    registrar("Deploy concluído");
+}

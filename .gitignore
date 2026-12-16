@@ -1,0 +1,4 @@
+__pycache__/
+.antlr/
+log.txt
+.pytest_cache/

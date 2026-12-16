@@ -1,0 +1,3 @@
+// Erro semântico: executar espera string
+int codigo = 42;
+executar(codigo);

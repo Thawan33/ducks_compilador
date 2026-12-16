@@ -1,0 +1,3 @@
+// Erro semântico: mesma variável declarada duas vezes no mesmo escopo
+string tarefa = "backup";
+string tarefa = "deploy";

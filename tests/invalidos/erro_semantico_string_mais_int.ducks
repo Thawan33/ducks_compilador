@@ -1,0 +1,3 @@
+// Erro semântico: string + int não é permitido (use texto)
+int falhas = 2;
+registrar("falhas: " + falhas);

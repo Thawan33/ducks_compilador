@@ -1,0 +1,8 @@
+// Declaração, atribuição e comandos nativos
+int tentativas = 3;
+float limite = 75.5;
+string servidor = "srv-01";
+
+registrar("Iniciando rotina em " + servidor);
+executar("backup_diario");
+tentativas = tentativas - 1;

@@ -1,0 +1,17 @@
+// Escopos aninhados, sombreamento e conversão com texto()
+int n = 2;
+float media = n / 4.0;
+registrar("média: " + texto(media));
+
+for (int i = 0; i < n; i = i + 1) {
+    int n = 10;            // sombreia o n global dentro do bloco
+    registrar("n interno: " + texto(n) + ", i: " + texto(i));
+}
+
+if (n % 2 == 0) {
+    registrar("n é par");
+} else if (n > 100) {
+    registrar("n muito grande");
+} else {
+    registrar("n é ímpar");
+}

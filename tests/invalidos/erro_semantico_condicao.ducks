@@ -1,0 +1,5 @@
+// Erro semântico: condição do if precisa ser uma comparação
+int ativo = 1;
+if (ativo) {
+    registrar("ativo");
+}

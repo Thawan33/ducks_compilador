@@ -1,0 +1,10 @@
+// for com escopo próprio: i só existe dentro do laço
+int total = 5;
+string tarefa = "enviar_relatorio";
+
+for (int i = 0; i < total; i = i + 1) {
+    executar(tarefa);
+    if (i == total - 1) {
+        registrar("Último envio concluído");
+    }
+}

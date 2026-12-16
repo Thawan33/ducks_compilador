@@ -1,0 +1,5 @@
+// Erro semântico: i só existe dentro do for
+for (int i = 0; i < 3; i = i + 1) {
+    executar("tarefa");
+}
+registrar(texto(i));
