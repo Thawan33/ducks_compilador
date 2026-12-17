@@ -38,11 +38,11 @@ def test_comandos_nativos_coletam_efeitos_e_chamam_callbacks():
 
 
 def test_promove_int_para_float_e_divisao_inteira():
-    codigo = "int metade = 8 / 2; float medida = 3; medida = medida / 2;"
+    codigo = "int metade = 7 / 2; float medida = 3; medida = medida / 2;"
 
     resultado = executar(codigo)
 
-    assert resultado.variaveis == {"metade": 4, "medida": 1.5}
+    assert resultado.variaveis == {"metade": 3, "medida": 1.5}
 
 
 @pytest.mark.parametrize("expressao", ["10 / 0", "10 % 0"])
