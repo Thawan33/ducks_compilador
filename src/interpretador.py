@@ -160,13 +160,13 @@ class Interpretador:
         if op == "/":
             if dir_ == 0:
                 self._erro(no, "divisão por zero")
-            return esq / dir_
-        if op == "/":
-            if dir_ == 0:
-                self._erro(no, "divisão por zero")
             if type(esq) is int and type(dir_) is int:
                 return esq // dir_
             return esq / dir_
+        if op == "%":
+            if dir_ == 0:
+                self._erro(no, "módulo por zero")
+            return esq % dir_
         if op == "<":
             return esq < dir_
         if op == ">":
